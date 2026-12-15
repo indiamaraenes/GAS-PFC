@@ -52,3 +52,20 @@ Para utilizar este projeto, siga os passos abaixo:
 
 Após a configuração, o menu "Formulários" aparecerá na sua planilha. Ao clicar nos itens do menu, os formulários HTML serão abertos em uma janela modal, permitindo a inserção de dados que serão automaticamente salvos nas abas correspondentes da planilha.
 
+
+## Funções do Code.js
+
+A função `onOpen()` cria o menu **Formulários** na planilha, com os seguintes itens, cada um abrindo um formulário HTML em uma janela modal:
+
+| Item do menu | Função | Formulário |
+|---|---|---|
+| Chamado Técnico (CT) | `openFormCt()` | `formulario_tecnico` |
+| CGI-DPI-CHEFIA | `openFormChefia()` | `formulario_chefia` |
+| Substituição | `openFormSubstituicao()` | `formulario_substituicao` |
+| Ver datas Expiradas - Substituição | `checkExpiredDates()` | — |
+| Pré-análise | `openFormPreanalise()` | `formulario_preanalise` |
+| RH | `openFormRH()` | `formulario_rh` |
+| DPPD | `openFormCronograma()` | `formulario_cronograma` |
+| Sigo/Ouvidoria | `openFormSigo()` | `formulario_sigo` |
+
+O item "Ver datas Expiradas - Substituição" não abre um formulário: ele executa `checkExpiredDates()`, a mesma função usada pelo gatilho de tempo para alertar sobre acessos de substituição com data de fim expirada.
